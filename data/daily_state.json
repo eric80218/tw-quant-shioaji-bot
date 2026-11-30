@@ -1,8 +1,10 @@
 {
   "date": "2026-11-30",
-  "order_count": 0,
-  "executed_hashes": [],
-  "invested_cost": 15018.0,
+  "order_count": 1,
+  "executed_hashes": [
+    "20261130_TW_2313_BUY_6D"
+  ],
+  "invested_cost": 29858.0,
   "realized_pnl": -2757.0,
   "positions": {
     "2412": {
@@ -13,6 +15,15 @@
       "ratchet_stop": 160.0,
       "score": 67.39,
       "buy_date": "2026-11-27"
+    },
+    "2313": {
+      "shares": 73,
+      "entry_price": 203.0,
+      "current_price": 203.0,
+      "highest_price": 203.0,
+      "ratchet_stop": 167.0,
+      "score": 71.4,
+      "buy_date": "2026-11-30"
     }
   }
 }
