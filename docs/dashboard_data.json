@@ -1,25 +1,16 @@
 {
-  "last_updated": "2026-12-01 12:50:56",
+  "last_updated": "2026-12-01 13:05:49",
   "is_live": true,
-  "market_regime": "BULL (0050站穩月線 98.5>=95.3 ‧ 開放 3 倉)",
-  "daily_order_count": 1,
+  "market_regime": "BULL (0050站穩月線 98.7>=95.3 ‧ 開放 3 倉)",
+  "daily_order_count": 2,
   "max_daily_orders": 3,
-  "nav": 47243.0,
-  "realized_pnl": -2757.0,
-  "available_cash": 724.0,
-  "invested_cost": 41795.0,
+  "nav": 46535.0,
+  "realized_pnl": -3465.0,
+  "available_cash": 15104.0,
+  "invested_cost": 26777.0,
   "single_slot_limit": 15000.0,
   "max_slots": 3,
   "positions": {
-    "2412": {
-      "shares": 89,
-      "entry_price": 168.5,
-      "current_price": 162.0,
-      "highest_price": 170.0,
-      "ratchet_stop": 160.0,
-      "score": 50.75,
-      "buy_date": "2026-11-27"
-    },
     "2313": {
       "shares": 73,
       "entry_price": 203.0,
@@ -32,14 +23,14 @@
     "2408": {
       "shares": 32,
       "entry_price": 372.5,
-      "current_price": 372.5,
+      "current_price": 372.0,
       "highest_price": 372.5,
-      "ratchet_stop": 311.0,
-      "score": 62.3,
+      "ratchet_stop": 311.5,
+      "score": 62.34,
       "buy_date": "2026-12-01"
     }
   },
-  "latest_signal": "2408 買進 32股 @ 372.5元 | 🟢 實盤已連線 (✅ 永豐模擬測試單已送出 (憑證解碼成功(2752 bytes)))",
+  "latest_signal": "2412 賣出 89股 @ 161.5元 | 🟢 實盤已連線 (✅ 永豐模擬測試單已送出 (憑證解碼成功(2752 bytes)))",
   "scanned_pool": [
     "8046",
     "2308",
@@ -66,16 +57,16 @@
     {
       "symbol": "6285",
       "name": "啟碁",
-      "price": 218.5,
-      "score": 66.1,
+      "price": 218.0,
+      "score": 65.8,
       "status": "WAIT"
     },
     {
       "symbol": "2408",
       "name": "南亞科",
       "price": 372.0,
-      "score": 62.3,
-      "status": "PASS"
+      "score": 62.34,
+      "status": "HOLDING"
     },
     {
       "symbol": "2344",
@@ -101,30 +92,30 @@
     {
       "symbol": "2327",
       "name": "國巨*",
-      "price": 389.5,
-      "score": 55.0,
+      "price": 390.0,
+      "score": 55.2,
       "status": "PASS"
     },
     {
       "symbol": "3711",
       "name": "日月光投控",
-      "price": 574.0,
-      "score": 53.4,
+      "price": 572.0,
+      "score": 52.9,
       "status": "WAIT"
     },
     {
       "symbol": "6213",
       "name": "聯茂",
-      "price": 485.5,
-      "score": 52.5,
+      "price": 484.0,
+      "score": 52.0,
       "status": "WAIT"
     },
     {
-      "symbol": "1303",
-      "name": "南亞",
-      "price": 271.5,
+      "symbol": "2303",
+      "name": "聯電",
+      "price": 96.4,
       "score": 50.8,
-      "status": "WAIT"
+      "status": "PASS"
     },
     {
       "symbol": "2412",
@@ -134,11 +125,18 @@
       "status": "HOLDING"
     },
     {
-      "symbol": "2303",
-      "name": "聯電",
-      "price": 96.3,
+      "symbol": "1303",
+      "name": "南亞",
+      "price": 271.0,
       "score": 50.6,
-      "status": "PASS"
+      "status": "WAIT"
+    },
+    {
+      "symbol": "2368",
+      "name": "金像電",
+      "price": 1000.0,
+      "score": 50.6,
+      "status": "WAIT"
     },
     {
       "symbol": "3189",
@@ -148,17 +146,17 @@
       "status": "PASS"
     },
     {
-      "symbol": "2368",
-      "name": "金像電",
-      "price": 999.0,
-      "score": 50.5,
-      "status": "WAIT"
-    },
-    {
       "symbol": "2603",
       "name": "長榮",
       "price": 252.5,
       "score": 46.9,
+      "status": "WAIT"
+    },
+    {
+      "symbol": "2317",
+      "name": "鴻海",
+      "price": 227.0,
+      "score": 46.4,
       "status": "WAIT"
     },
     {
@@ -169,24 +167,17 @@
       "status": "WAIT"
     },
     {
-      "symbol": "2317",
-      "name": "鴻海",
-      "price": 225.5,
-      "score": 45.2,
-      "status": "WAIT"
-    },
-    {
       "symbol": "8046",
       "name": "南電",
-      "price": 805.0,
-      "score": 43.1,
+      "price": 806.0,
+      "score": 43.3,
       "status": "WAIT"
     },
     {
       "symbol": "2882",
       "name": "國泰金",
-      "price": 103.5,
-      "score": 40.7,
+      "price": 104.0,
+      "score": 41.5,
       "status": "WAIT"
     },
     {
@@ -199,8 +190,8 @@
     {
       "symbol": "5871",
       "name": "中租-KY",
-      "price": 96.6,
-      "score": 33.4,
+      "price": 96.8,
+      "score": 33.8,
       "status": "WAIT"
     }
   ],
