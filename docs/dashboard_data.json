@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-01 14:53:20",
+  "last_updated": "2026-12-01 14:56:07",
   "is_live": true,
   "market_regime": "BULL (0050站穩月線 97.9>=95.3 ‧ 開放 3 倉)",
   "daily_order_count": 0,
@@ -20,7 +20,7 @@
       "score": 52.21
     }
   },
-  "latest_signal": "持倉棘輪安全 ‧ 無新增買賣訊號 | 🟢 實盤已連線 (✅ 永豐模擬測試單已送出 (憑證解碼成功(2752 bytes)))",
+  "latest_signal": "持倉棘輪安全 ‧ 無新增買賣訊號 | 🟢 永豐實盤與憑證已連線",
   "scanned_pool": [
     "8046",
     "2308",
