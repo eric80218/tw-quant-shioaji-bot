@@ -23,11 +23,14 @@ class Strategy6D:
             "2609": "陽明", "2368": "金像電", "1232": "大統益", "1216": "統一", "2881": "富邦金",
             "2882": "國泰金", "2891": "中信金", "2884": "玉山金", "5880": "合庫金", "2883": "凱基金",
             "2885": "元大金", "2303": "聯電", "2615": "萬海", "2618": "長榮航", "2610": "華航",
-            "3045": "台灣大", "4904": "遠傳", "2313": "華通", "3037": "欣興", "2344": "華邦電", "2408": "南亞科"
+            "3045": "台灣大", "4904": "遠傳", "2313": "華通", "3037": "欣興", "2344": "華邦電",
+            "2408": "南亞科", "2412": "中華電"
         }
         self.max_single_amount = 15000.0
         self.min_single_amount = 3510.0
         self.atr_multiplier = 2.0
+        self.max_stop_loss_pct = 0.08          # 單筆初始硬停損上限 (-8%)
+        self.market_crash_pct = -1.5           # 0050 單日重挫熔斷門檻 (-1.5%)
         self.rotation_threshold = 7.5
         self.market_regime = "BULL (大盤多頭 ‧ 開放 3 倉)"
         self.scan_details = []
@@ -67,14 +70,21 @@ class Strategy6D:
                 return 3
             df["MA20"] = df["Close"].rolling(window=20).mean()
             close_p = float(df.iloc[-1]["Close"])
+            prev_close = float(df.iloc[-2]["Close"])
             ma20 = float(df.iloc[-1]["MA20"])
+            daily_chg_pct = ((close_p - prev_close) / prev_close) * 100.0 if prev_close > 0 else 0.0
+
             if close_p < ma20:
-                self.market_regime = f"DEFENSIVE (0050跌破月線 {close_p:.1f}<{ma20:.1f} ‧ 限縮 1 倉)"
-                return 1
-            else:
-                self.market_regime = f"BULL (0050站穩月線 {close_p:.1f}>={ma20:.1f} ‧ 開放 3 倉)"
-                return 3
-        except Exception:
+                self.market_regime = f"DEFENSIVE (0050跌破月線 {close_p:.1f}<{ma20:.1f} ‧ 空手 0 倉)"
+                return 0
+            if daily_chg_pct <= self.market_crash_pct:
+                self.market_regime = f"DEFENSIVE (0050單日重挫 {daily_chg_pct:.2f}% ‧ 暫停開倉 0 倉)"
+                return 0
+
+            self.market_regime = f"BULL (0050站穩月線 {close_p:.1f}>={ma20:.1f} ‧ 開放 3 倉)"
+            return 3
+        except Exception as e:
+            print(f"-> [大盤濾網異常] {e}")
             return 3
 
     def fetch_dynamic_top20(self) -> list:
@@ -147,15 +157,22 @@ class Strategy6D:
                     continue
                 df = self.calculate_indicators(df)
                 latest = df.iloc[-1]
+                if pd.isna(latest['ATR_14']) or pd.isna(latest['RSI_14']) or pd.isna(latest['MA5']):
+                    continue
+
                 close_p = float(latest['Close'])
                 atr = float(latest['ATR_14'])
                 rsi = float(latest['RSI_14'])
                 ma5 = float(latest['MA5'])
 
-                highest_p = max(float(pos.get("highest_price", close_p)), close_p)
-                raw_stop = self.align_tw_tick(highest_p - (self.atr_multiplier * atr), side="NONE")
-
                 entry_p = float(pos["entry_price"])
+                highest_p = max(float(pos.get("highest_price", close_p)), close_p)
+
+                # 取 14D ATR 移動停損與 -8% 硬停損上限兩者較嚴格者
+                atr_stop = self.align_tw_tick(highest_p - (self.atr_multiplier * atr), side="NONE")
+                hard_stop = self.align_tw_tick(entry_p * (1.0 - self.max_stop_loss_pct), side="NONE")
+                raw_stop = max(atr_stop, hard_stop)
+
                 if highest_p >= entry_p + (1.5 * atr):
                     raw_stop = max(raw_stop, self.align_tw_tick(entry_p * 1.005, side="NONE"))
 
@@ -172,7 +189,9 @@ class Strategy6D:
                     weakest_symbol = sym
 
                 if close_p <= new_ratchet_stop and atr_sell_order is None:
-                    sell_limit_price = self.align_tw_tick(close_p, side="SELL", aggressive_ticks=1)
+                    # 停損賣單讓價 3 檔確保零股順利撮合出清
+                    sell_limit_price = self.align_tw_tick(close_p, side="SELL", aggressive_ticks=3)
+                    stop_label = "-8% 硬停損上限" if new_ratchet_stop <= hard_stop else "14D ATR 棘輪線"
                     atr_sell_order = {
                         "hash_id": f"{today_str}_TW_{sym}_SELL_ATR",
                         "symbol": sym,
@@ -183,7 +202,7 @@ class Strategy6D:
                         "strategy_score": current_score,
                         "atr": round(atr, 2),
                         "ratchet_stop": new_ratchet_stop,
-                        "reason": f"盤中防崩盤：跌破 14D ATR 棘輪線 ({new_ratchet_stop}元)"
+                        "reason": f"盤中防崩盤：跌破 {stop_label} ({new_ratchet_stop}元)"
                     }
             except Exception as e:
                 print(f"-> 巡檢持倉 {sym} 發生異常: {e}")
@@ -214,6 +233,8 @@ class Strategy6D:
                     continue
                 df = self.calculate_indicators(df)
                 latest, prev = df.iloc[-1], df.iloc[-2]
+                if pd.isna(latest['ATR_14']) or pd.isna(latest['RSI_14']) or pd.isna(prev['RSI_14']) or pd.isna(latest['MA20']):
+                    continue
 
                 close_p = float(latest['Close'])
                 ma5 = float(latest['MA5'])
@@ -236,7 +257,9 @@ class Strategy6D:
                 if is_pass and score > highest_score:
                     highest_score = score
                     buy_limit_price = self.align_tw_tick(close_p, side="BUY", aggressive_ticks=1)
-                    init_stop = self.align_tw_tick(close_p - (self.atr_multiplier * atr), side="NONE")
+                    atr_stop = self.align_tw_tick(close_p - (self.atr_multiplier * atr), side="NONE")
+                    hard_stop = self.align_tw_tick(close_p * (1.0 - self.max_stop_loss_pct), side="NONE")
+                    init_stop = max(atr_stop, hard_stop)
                     best_candidate = {
                         "symbol": pure_sym,
                         "price": buy_limit_price,
@@ -249,12 +272,12 @@ class Strategy6D:
 
         self.scan_details.sort(key=lambda x: x.get("score", 0), reverse=True)
 
-        # 嚴格交易時段鎖：週末 (weekday >= 5) 或盤後/盤前 (不在 09:00~13:25 之間) 僅更新雷達，絕不發送買賣委託！
+        # 嚴格交易時段鎖：週末 (weekday >= 5) 或盤後/盤前 (不在 09:00~13:25 之間) 僅更新雷達，絕不發送買賣委託
         if weekday >= 5 or not (900 <= current_hm <= 1325):
             print("-> [非交易時段保護] 目前為休市時間，僅更新 20 強戰情雷達，不發送買賣單。")
             return None
 
-        # 盤中 09:00 ~ 13:25 若觸發 ATR 停損，優先執行停損賣出
+        # 盤中 09:00 ~ 13:25 若觸發停損，優先執行停損賣出（不受空頭 0 倉限制）
         if atr_sell_order:
             return atr_sell_order
 
@@ -262,27 +285,34 @@ class Strategy6D:
         if current_hm < 1245:
             return None
 
+        # 空頭 0 倉防護：大盤處於防禦狀態時只賣不買，禁止新開倉與換股輪動
+        if allowed_slots <= 0:
+            print(f"-> [空頭 0 倉防護] {self.market_regime}，禁止買進與換股。")
+            return None
+
         if not best_candidate:
             return None
 
-        if len(positions) >= allowed_slots and weakest_symbol:
-            score_diff = round(best_candidate["score"] - weakest_score, 2)
-            if score_diff >= self.rotation_threshold:
-                weak_pos = positions[weakest_symbol]
-                raw_sell_p = float(weak_pos.get("current_price", weak_pos["entry_price"]))
-                sell_limit_price = self.align_tw_tick(raw_sell_p, side="SELL", aggressive_ticks=1)
-                return {
-                    "hash_id": f"{today_str}_TW_{weakest_symbol}_SELL_ROTATE",
-                    "symbol": weakest_symbol,
-                    "side": "SELL",
-                    "order_type": "LIMIT",
-                    "price": sell_limit_price,
-                    "shares": int(weak_pos["shares"]),
-                    "strategy_score": weakest_score,
-                    "atr": best_candidate["atr"],
-                    "ratchet_stop": weak_pos["ratchet_stop"],
-                    "reason": f"換股輪動：{best_candidate['symbol']} 領先 +{score_diff} 分"
-                }
+        # 已達開放倉數上限：僅評估換股輪動，絕不超買
+        if len(positions) >= allowed_slots:
+            if weakest_symbol:
+                score_diff = round(best_candidate["score"] - weakest_score, 2)
+                if score_diff >= self.rotation_threshold:
+                    weak_pos = positions[weakest_symbol]
+                    raw_sell_p = float(weak_pos.get("current_price", weak_pos["entry_price"]))
+                    sell_limit_price = self.align_tw_tick(raw_sell_p, side="SELL", aggressive_ticks=2)
+                    return {
+                        "hash_id": f"{today_str}_TW_{weakest_symbol}_SELL_ROTATE",
+                        "symbol": weakest_symbol,
+                        "side": "SELL",
+                        "order_type": "LIMIT",
+                        "price": sell_limit_price,
+                        "shares": int(weak_pos["shares"]),
+                        "strategy_score": weakest_score,
+                        "atr": best_candidate["atr"],
+                        "ratchet_stop": weak_pos["ratchet_stop"],
+                        "reason": f"換股輪動：{best_candidate['symbol']} 領先 +{score_diff} 分"
+                    }
             return None
 
         target_amount = min(self.max_single_amount, available_cash * 0.95)
@@ -303,5 +333,5 @@ class Strategy6D:
             "strategy_score": best_candidate["score"],
             "atr": best_candidate["atr"],
             "ratchet_stop": best_candidate["ratchet_stop"],
-            "reason": f"尾盤確認突破+Tick對齊 (棘輪停損 {best_candidate['ratchet_stop']}元)"
+            "reason": f"尾盤確認突破+Tick對齊 (棘輪/-8%硬停損 {best_candidate['ratchet_stop']}元)"
         }
