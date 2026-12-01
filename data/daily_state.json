@@ -2,7 +2,7 @@
   "date": "2026-12-01",
   "order_count": 0,
   "executed_hashes": [],
-  "invested_cost": 15049.0,
+  "invested_cost": 15048.9,
   "realized_pnl": -3465.0,
   "positions": {
     "2412": {
@@ -11,7 +11,7 @@
       "highest_price": 168.5,
       "current_price": 162.5,
       "ratchet_stop": 161.5,
-      "score": 55.0
+      "score": 52.21
     }
   }
 }
