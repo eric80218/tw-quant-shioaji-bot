@@ -13,11 +13,11 @@ class RiskManagement:
         self.max_single_position = 15000.0  # 單倉最高上限 15,000 元
         self.min_order_amount = 3510.0      # 永豐金 2 折低消門檻
         self.max_daily_orders = 3           # FUSE 4: 單日最多交易 3 筆
-        self.max_slots = 3                  # 最多持有 3 倉
+        self.max_slots = 3                  # 最多持有 3 倉（空頭時動態降為 0 倉）
         self.daily_state = self._load_state()
 
     def _load_state(self) -> dict:
-        os.makedirs(os.path.dirname(self.state_file), exist_ok=True)
+        os.makedirs(os.path.dirname(self.state_file) or ".", exist_ok=True)
         today_str = datetime.now(TAIWAN_TZ).strftime("%Y-%m-%d")
         default_state = {
             "date": today_str,
@@ -44,7 +44,7 @@ class RiskManagement:
         return default_state
 
     def save_state(self):
-        os.makedirs(os.path.dirname(self.state_file), exist_ok=True)
+        os.makedirs(os.path.dirname(self.state_file) or ".", exist_ok=True)
         with open(self.state_file, "w", encoding="utf-8") as f:
             json.dump(self.daily_state, f, ensure_ascii=False, indent=2)
 
@@ -64,7 +64,7 @@ class RiskManagement:
 
         # FUSE 4: 冪等鎖與單日次數上限
         if hash_id in self.daily_state.get("executed_hashes", []):
-            return False, f"FUSE 4 攔截：重覆訊號 ({hash_id})"
+            return False, f"FUSE 4 攔截：重複訊號 ({hash_id})"
 
         if self.daily_state.get("order_count", 0) >= self.max_daily_orders:
             return False, f"FUSE 4 攔截：已達單日交易上限 ({self.max_daily_orders} 筆)"
@@ -73,6 +73,10 @@ class RiskManagement:
         today_str = datetime.now(TAIWAN_TZ).strftime("%Y-%m-%d")
 
         if side == "BUY":
+            if self.max_slots <= 0:
+                return False, "FUSE 5 攔截：大盤防禦期空手 0 倉，禁止新開倉"
+            if symbol in positions:
+                return False, f"FUSE 4 攔截：已持有 {symbol}，禁止重複加碼同標的"
             if len(positions) >= self.max_slots:
                 return False, f"FUSE 5 攔截：已達目前允許持倉上限 ({self.max_slots} 倉)"
             if amount > self.max_single_position:
@@ -85,6 +89,9 @@ class RiskManagement:
         elif side == "SELL":
             if symbol not in positions:
                 return False, f"FUSE 1 攔截：帳本無 {symbol} 持倉，禁止賣出底倉"
+            held_shares = int(positions[symbol].get("shares", 0))
+            if shares <= 0 or shares > held_shares:
+                return False, f"FUSE 1 攔截：賣出股數異常 ({shares} / 持有 {held_shares})"
             if positions[symbol].get("buy_date") == today_str:
                 return False, f"FUSE 4 攔截：T+1 零股保護鎖，禁止當日沖銷 ({symbol})"
 
@@ -112,7 +119,7 @@ class RiskManagement:
                 "entry_price": price,
                 "current_price": price,
                 "highest_price": price,
-                "ratchet_stop": order_intent.get("ratchet_stop", round(price * 0.93, 2)),
+                "ratchet_stop": order_intent.get("ratchet_stop", round(price * 0.92, 2)),
                 "score": order_intent.get("strategy_score", 0.0),
                 "buy_date": today_str
             }
