@@ -9,9 +9,9 @@
       "shares": 90,
       "entry_price": 167.21,
       "highest_price": 168.5,
-      "current_price": 163.5,
+      "current_price": 162.5,
       "ratchet_stop": 161.5,
-      "score": 52.82
+      "score": 50.06
     }
   }
 }
