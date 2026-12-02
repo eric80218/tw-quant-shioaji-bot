@@ -1,17 +1,10 @@
 {
   "date": "2026-12-02",
-  "order_count": 0,
-  "executed_hashes": [],
-  "invested_cost": 15048.9,
-  "realized_pnl": -3465.0,
-  "positions": {
-    "2412": {
-      "shares": 90,
-      "entry_price": 167.21,
-      "highest_price": 168.5,
-      "current_price": 162.5,
-      "ratchet_stop": 161.5,
-      "score": 50.06
-    }
-  }
+  "order_count": 1,
+  "executed_hashes": [
+    "20261202_TW_2412_SELL_ATR"
+  ],
+  "invested_cost": 0.0,
+  "realized_pnl": -4199.0,
+  "positions": {}
 }
