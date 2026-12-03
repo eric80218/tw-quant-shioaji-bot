@@ -5,7 +5,7 @@
     "20261203_TW_2355_BUY_6D",
     "20261203_TW_6285_SELL_ROTATE"
   ],
-  "invested_cost": 25739.0,
+  "invested_cost": 14868.9,
   "realized_pnl": -3528.0,
   "positions": {
     "6213": {
@@ -16,15 +16,6 @@
       "ratchet_stop": 475.0,
       "score": 70.25,
       "buy_date": "2026-12-02"
-    },
-    "2355": {
-      "shares": 142,
-      "entry_price": 76.7,
-      "current_price": 76.7,
-      "highest_price": 76.7,
-      "ratchet_stop": 70.6,
-      "score": 70.56,
-      "buy_date": "2026-12-03"
     }
   }
 }
