@@ -1,11 +1,12 @@
 {
   "date": "2026-12-03",
-  "order_count": 1,
+  "order_count": 2,
   "executed_hashes": [
-    "20261203_TW_2355_BUY_6D"
+    "20261203_TW_2355_BUY_6D",
+    "20261203_TW_6285_SELL_ROTATE"
   ],
-  "invested_cost": 40600.0,
-  "realized_pnl": -4199.0,
+  "invested_cost": 25739.0,
+  "realized_pnl": -3528.0,
   "positions": {
     "6213": {
       "shares": 29,
@@ -16,22 +17,13 @@
       "score": 70.25,
       "buy_date": "2026-12-02"
     },
-    "6285": {
-      "shares": 71,
-      "entry_price": 208.79,
-      "current_price": 220.5,
-      "highest_price": 220.5,
-      "ratchet_stop": 192.0,
-      "score": 62.05,
-      "buy_date": "2026-12-02"
-    },
     "2355": {
       "shares": 142,
       "entry_price": 76.7,
       "current_price": 76.7,
       "highest_price": 76.7,
       "ratchet_stop": 70.6,
-      "score": 70.6,
+      "score": 70.56,
       "buy_date": "2026-12-03"
     }
   }

@@ -1,13 +1,13 @@
 {
-  "last_updated": "2026-12-03 12:50:52",
+  "last_updated": "2026-12-03 13:05:55",
   "is_live": true,
-  "market_regime": "BULL (0050站穩月線 99.2>=95.2 ‧ 開放 3 倉)",
-  "daily_order_count": 1,
+  "market_regime": "BULL (0050站穩月線 99.3>=95.3 ‧ 開放 3 倉)",
+  "daily_order_count": 2,
   "max_daily_orders": 3,
-  "nav": 45801.0,
-  "realized_pnl": -4199.0,
-  "available_cash": 621.0,
-  "invested_cost": 40600.0,
+  "nav": 46472.0,
+  "realized_pnl": -3528.0,
+  "available_cash": 16086.0,
+  "invested_cost": 25739.0,
   "single_slot_limit": 15000.0,
   "max_slots": 3,
   "positions": {
@@ -20,26 +20,17 @@
       "score": 70.25,
       "buy_date": "2026-12-02"
     },
-    "6285": {
-      "shares": 71,
-      "entry_price": 208.79,
-      "current_price": 220.5,
-      "highest_price": 220.5,
-      "ratchet_stop": 192.0,
-      "score": 62.05,
-      "buy_date": "2026-12-02"
-    },
     "2355": {
       "shares": 142,
       "entry_price": 76.7,
       "current_price": 76.7,
       "highest_price": 76.7,
       "ratchet_stop": 70.6,
-      "score": 70.6,
+      "score": 70.56,
       "buy_date": "2026-12-03"
     }
   },
-  "latest_signal": "2355 買進 142股 @ 76.7元 | 🟢 永豐實盤與憑證已連線",
+  "latest_signal": "6285 賣出 71股 @ 219.5元 | 🟢 永豐實盤與憑證已連線",
   "scanned_pool": [
     "3037",
     "6213",
@@ -64,18 +55,18 @@
   ],
   "scan_details": [
     {
-      "symbol": "2355",
-      "name": "敬鵬",
-      "price": 76.7,
-      "score": 70.6,
+      "symbol": "3715",
+      "name": "定穎投控",
+      "price": 173.0,
+      "score": 70.9,
       "status": "PASS"
     },
     {
-      "symbol": "3715",
-      "name": "定穎投控",
-      "price": 172.5,
-      "score": 70.5,
-      "status": "PASS"
+      "symbol": "2355",
+      "name": "敬鵬",
+      "price": 76.7,
+      "score": 70.56,
+      "status": "HOLDING"
     },
     {
       "symbol": "6213",
@@ -87,29 +78,29 @@
     {
       "symbol": "2313",
       "name": "華通",
-      "price": 234.0,
-      "score": 67.6,
+      "price": 235.5,
+      "score": 68.5,
       "status": "WAIT"
     },
     {
       "symbol": "3037",
       "name": "欣興",
-      "price": 825.0,
-      "score": 63.8,
+      "price": 826.0,
+      "score": 63.9,
       "status": "PASS"
     },
     {
       "symbol": "2603",
       "name": "長榮",
-      "price": 268.0,
-      "score": 61.0,
+      "price": 268.5,
+      "score": 61.4,
       "status": "PASS"
     },
     {
       "symbol": "2360",
       "name": "致茂",
-      "price": 1345.0,
-      "score": 57.1,
+      "price": 1350.0,
+      "score": 57.6,
       "status": "PASS"
     },
     {
@@ -129,29 +120,29 @@
     {
       "symbol": "2408",
       "name": "南亞科",
-      "price": 371.0,
-      "score": 55.4,
+      "price": 370.5,
+      "score": 55.2,
       "status": "PASS"
     },
     {
       "symbol": "2327",
       "name": "國巨*",
-      "price": 401.0,
-      "score": 55.1,
+      "price": 400.5,
+      "score": 54.9,
       "status": "PASS"
     },
     {
       "symbol": "4958",
       "name": "臻鼎-KY",
-      "price": 422.5,
-      "score": 55.0,
+      "price": 422.0,
+      "score": 54.8,
       "status": "PASS"
     },
     {
       "symbol": "3711",
       "name": "日月光投控",
-      "price": 592.0,
-      "score": 54.9,
+      "price": 591.0,
+      "score": 54.6,
       "status": "PASS"
     },
     {
@@ -164,8 +155,8 @@
     {
       "symbol": "3189",
       "name": "景碩",
-      "price": 620.0,
-      "score": 51.8,
+      "price": 619.0,
+      "score": 51.6,
       "status": "PASS"
     },
     {
@@ -176,6 +167,13 @@
       "status": "PASS"
     },
     {
+      "symbol": "1802",
+      "name": "台玻",
+      "price": 70.1,
+      "score": 47.6,
+      "status": "PASS"
+    },
+    {
       "symbol": "2303",
       "name": "聯電",
       "price": 94.8,
@@ -183,17 +181,10 @@
       "status": "PASS"
     },
     {
-      "symbol": "1802",
-      "name": "台玻",
-      "price": 69.3,
-      "score": 46.0,
-      "status": "WAIT"
-    },
-    {
       "symbol": "2368",
       "name": "金像電",
-      "price": 944.0,
-      "score": 43.8,
+      "price": 950.0,
+      "score": 44.7,
       "status": "WAIT"
     },
     {
