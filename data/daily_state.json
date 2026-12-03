@@ -17,10 +17,10 @@
     "6285": {
       "shares": 71,
       "entry_price": 208.79,
-      "current_price": 214.0,
-      "highest_price": 214.0,
+      "current_price": 216.0,
+      "highest_price": 216.0,
       "ratchet_stop": 192.0,
-      "score": 57.92,
+      "score": 59.21,
       "buy_date": "2026-12-02"
     }
   }
