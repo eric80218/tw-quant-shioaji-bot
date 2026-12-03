@@ -1,99 +1,106 @@
 {
-  "last_updated": "2026-12-02 13:05:50",
+  "last_updated": "2026-12-03 08:51:03",
   "is_live": true,
-  "market_regime": "BULL (0050站穩月線 97.4>=95.3 ‧ 開放 3 倉)",
-  "daily_order_count": 3,
+  "market_regime": "BULL (0050站穩月線 nan>=nan ‧ 開放 3 倉)",
+  "daily_order_count": 0,
   "max_daily_orders": 3,
   "nav": 45801.0,
   "realized_pnl": -4199.0,
-  "available_cash": 11492.0,
-  "invested_cost": 29729.0,
+  "available_cash": 11528.0,
+  "invested_cost": 29693.0,
   "single_slot_limit": 15000.0,
   "max_slots": 3,
   "positions": {
     "6213": {
       "shares": 29,
       "entry_price": 512.72,
-      "current_price": 517.0,
+      "current_price": 516.0,
       "highest_price": 517.0,
       "ratchet_stop": 474.5,
-      "score": 62.45,
+      "score": 62.17,
       "buy_date": "2026-12-02"
     },
     "6285": {
       "shares": 71,
-      "entry_price": 209.0,
-      "current_price": 209.0,
+      "entry_price": 208.79,
+      "current_price": 208.5,
       "highest_price": 209.0,
       "ratchet_stop": 192.0,
-      "score": 57.5,
+      "score": 57.46,
       "buy_date": "2026-12-02"
     }
   },
-  "latest_signal": "6285 買進 71股 @ 209.0元 | 🟢 永豐實盤與憑證已連線",
+  "latest_signal": "持倉棘輪安全 ‧ 無新增買賣訊號 | 🟢 永豐實盤與憑證已連線",
   "scanned_pool": [
-    "3189",
+    "3037",
+    "6213",
+    "2313",
     "1303",
-    "2327",
-    "2308",
-    "3711",
-    "1802",
+    "3189",
     "2408",
     "8046",
-    "2303",
-    "3037",
+    "2308",
+    "1802",
+    "2327",
     "2368",
+    "2303",
+    "2355",
     "2344",
-    "6213",
     "4958",
-    "3715",
-    "6285",
+    "3711",
+    "2360",
+    "3026",
     "2603",
-    "2313",
-    "2615",
-    "2317"
+    "3715"
   ],
   "scan_details": [
     {
       "symbol": "2313",
       "name": "華通",
-      "price": 225.5,
-      "score": 70.9,
+      "price": 226.0,
+      "score": 71.2,
+      "status": "WAIT"
+    },
+    {
+      "symbol": "2355",
+      "name": "敬鵬",
+      "price": 69.8,
+      "score": 64.5,
+      "status": "WAIT"
+    },
+    {
+      "symbol": "3715",
+      "name": "定穎投控",
+      "price": 162.0,
+      "score": 63.6,
       "status": "WAIT"
     },
     {
       "symbol": "6213",
       "name": "聯茂",
-      "price": 517.0,
-      "score": 62.45,
+      "price": 516.0,
+      "score": 62.17,
       "status": "HOLDING"
     },
     {
-      "symbol": "3715",
-      "name": "定穎投控",
-      "price": 159.0,
-      "score": 60.7,
-      "status": "WAIT"
-    },
-    {
-      "symbol": "6285",
-      "name": "啟碁",
-      "price": 208.5,
-      "score": 57.5,
+      "symbol": "3037",
+      "name": "欣興",
+      "price": 759.0,
+      "score": 54.6,
       "status": "PASS"
     },
     {
       "symbol": "4958",
       "name": "臻鼎-KY",
-      "price": 410.5,
-      "score": 55.2,
+      "price": 408.0,
+      "score": 54.3,
       "status": "PASS"
     },
     {
-      "symbol": "3037",
-      "name": "欣興",
-      "price": 752.0,
-      "score": 53.3,
+      "symbol": "2603",
+      "name": "長榮",
+      "price": 256.0,
+      "score": 54.0,
       "status": "PASS"
     },
     {
@@ -104,80 +111,73 @@
       "status": "PASS"
     },
     {
-      "symbol": "2603",
-      "name": "長榮",
-      "price": 254.0,
-      "score": 52.1,
-      "status": "PASS"
-    },
-    {
       "symbol": "3711",
       "name": "日月光投控",
-      "price": 568.0,
-      "score": 51.9,
+      "price": 564.0,
+      "score": 50.9,
       "status": "PASS"
     },
     {
-      "symbol": "2615",
-      "name": "萬海",
-      "price": 104.5,
-      "score": 51.2,
-      "status": "PASS"
+      "symbol": "2360",
+      "name": "致茂",
+      "price": 1250.0,
+      "score": 47.5,
+      "status": "WAIT"
     },
     {
       "symbol": "2327",
       "name": "國巨*",
-      "price": 376.0,
-      "score": 47.9,
+      "price": 374.0,
+      "score": 47.1,
       "status": "PASS"
     },
     {
       "symbol": "2344",
       "name": "華邦電",
-      "price": 113.5,
-      "score": 45.9,
+      "price": 114.0,
+      "score": 46.5,
       "status": "PASS"
     },
     {
-      "symbol": "1802",
-      "name": "台玻",
-      "price": 66.7,
-      "score": 45.4,
+      "symbol": "3026",
+      "name": "禾伸堂",
+      "price": 418.0,
+      "score": 46.1,
       "status": "WAIT"
     },
     {
       "symbol": "2303",
       "name": "聯電",
-      "price": 92.6,
-      "score": 44.9,
+      "price": 92.9,
+      "score": 45.3,
       "status": "WAIT"
     },
     {
-      "symbol": "2317",
-      "name": "鴻海",
-      "price": 224.5,
-      "score": 43.4,
+      "symbol": "1802",
+      "name": "台玻",
+      "price": 66.1,
+      "score": 44.3,
       "status": "WAIT"
     },
     {
       "symbol": "3189",
       "name": "景碩",
-      "price": 576.0,
-      "score": 42.8,
+      "price": 580.0,
+      "score": 43.7,
       "status": "WAIT"
     },
     {
       "symbol": "2368",
       "name": "金像電",
-      "price": 922.0,
-      "score": 42.3,
+      "price": 921.0,
+      "score": 42.2,
       "status": "WAIT"
     },
     {
       "symbol": "1303",
       "name": "南亞",
-      "price": 252.5,
-      "score": 41.3,
+      "price": 254.0,
+      "score": 42.1,
       "status": "WAIT"
     },
     {
@@ -190,8 +190,8 @@
     {
       "symbol": "8046",
       "name": "南電",
-      "price": 731.0,
-      "score": 32.5,
+      "price": 733.0,
+      "score": 32.8,
       "status": "WAIT"
     }
   ],
