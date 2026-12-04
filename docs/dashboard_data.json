@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-12-04 09:50:58",
+  "last_updated": "2026-12-04 10:50:53",
   "is_live": true,
-  "market_regime": "BULL (0050站穩月線 99.2>=95.3 ‧ 開放 3 倉)",
+  "market_regime": "BULL (0050站穩月線 98.2>=95.2 ‧ 開放 3 倉)",
   "daily_order_count": 0,
   "max_daily_orders": 3,
   "nav": 46472.0,
@@ -53,115 +53,108 @@
       "status": "HOLDING"
     },
     {
-      "symbol": "2355",
-      "name": "敬鵬",
-      "price": 75.0,
-      "score": 67.1,
-      "status": "PASS"
-    },
-    {
       "symbol": "3037",
       "name": "欣興",
-      "price": 825.0,
-      "score": 65.4,
+      "price": 824.0,
+      "score": 65.2,
       "status": "PASS"
     },
     {
       "symbol": "2308",
       "name": "台達電",
-      "price": 1255.0,
-      "score": 64.9,
+      "price": 1250.0,
+      "score": 64.2,
+      "status": "PASS"
+    },
+    {
+      "symbol": "2355",
+      "name": "敬鵬",
+      "price": 73.6,
+      "score": 64.1,
       "status": "PASS"
     },
     {
       "symbol": "3715",
       "name": "定穎投控",
-      "price": 169.0,
-      "score": 64.9,
+      "price": 166.0,
+      "score": 62.0,
+      "status": "WAIT"
+    },
+    {
+      "symbol": "2313",
+      "name": "華通",
+      "price": 227.0,
+      "score": 61.9,
       "status": "PASS"
     },
     {
       "symbol": "3711",
       "name": "日月光投控",
-      "price": 616.0,
-      "score": 64.3,
-      "status": "PASS"
-    },
-    {
-      "symbol": "2313",
-      "name": "華通",
-      "price": 228.0,
-      "score": 62.6,
-      "status": "PASS"
-    },
-    {
-      "symbol": "2360",
-      "name": "致茂",
-      "price": 1360.0,
-      "score": 61.3,
-      "status": "PASS"
-    },
-    {
-      "symbol": "2408",
-      "name": "南亞科",
-      "price": 375.0,
-      "score": 60.1,
-      "status": "PASS"
-    },
-    {
-      "symbol": "2301",
-      "name": "光寶科",
-      "price": 227.5,
-      "score": 59.2,
+      "price": 600.0,
+      "score": 60.4,
       "status": "PASS"
     },
     {
       "symbol": "8996",
       "name": "高力",
-      "price": 1300.0,
-      "score": 58.7,
+      "price": 1310.0,
+      "score": 59.8,
+      "status": "PASS"
+    },
+    {
+      "symbol": "2360",
+      "name": "致茂",
+      "price": 1340.0,
+      "score": 59.0,
+      "status": "PASS"
+    },
+    {
+      "symbol": "2408",
+      "name": "南亞科",
+      "price": 367.5,
+      "score": 57.2,
+      "status": "PASS"
+    },
+    {
+      "symbol": "2301",
+      "name": "光寶科",
+      "price": 223.0,
+      "score": 55.9,
       "status": "PASS"
     },
     {
       "symbol": "4958",
       "name": "臻鼎-KY",
-      "price": 419.0,
-      "score": 56.3,
+      "price": 416.5,
+      "score": 55.4,
       "status": "PASS"
     },
     {
       "symbol": "2327",
       "name": "國巨*",
-      "price": 393.0,
-      "score": 55.4,
+      "price": 389.0,
+      "score": 53.8,
       "status": "PASS"
     },
     {
       "symbol": "3189",
       "name": "景碩",
-      "price": 613.0,
-      "score": 53.4,
+      "price": 606.0,
+      "score": 51.7,
       "status": "PASS"
     },
     {
       "symbol": "1303",
       "name": "南亞",
-      "price": 273.0,
-      "score": 52.6,
+      "price": 270.5,
+      "score": 51.3,
       "status": "PASS"
     },
     {
       "symbol": "2303",
       "name": "聯電",
-      "price": 95.0,
-      "score": 51.1,
-      "status": "PASS"
-    },
-    {
-      "symbol": "1802",
-      "name": "台玻",
-      "price": 68.8,
-      "score": 46.4,
+      "price": 94.0,
+      "score": 49.4,
       "status": "PASS"
     },
     {
@@ -172,17 +165,24 @@
       "status": "WAIT"
     },
     {
+      "symbol": "1802",
+      "name": "台玻",
+      "price": 66.9,
+      "score": 42.8,
+      "status": "PASS"
+    },
+    {
       "symbol": "2368",
       "name": "金像電",
-      "price": 908.0,
-      "score": 43.6,
+      "price": 901.0,
+      "score": 42.7,
       "status": "WAIT"
     },
     {
       "symbol": "2882",
       "name": "國泰金",
-      "price": 97.6,
-      "score": 32.6,
+      "price": 97.9,
+      "score": 33.1,
       "status": "WAIT"
     }
   ],
