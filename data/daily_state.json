@@ -1,10 +1,7 @@
 {
-  "date": "2026-12-03",
-  "order_count": 2,
-  "executed_hashes": [
-    "20261203_TW_2355_BUY_6D",
-    "20261203_TW_6285_SELL_ROTATE"
-  ],
+  "date": "2026-12-04",
+  "order_count": 0,
+  "executed_hashes": [],
   "invested_cost": 14868.9,
   "realized_pnl": -3528.0,
   "positions": {
