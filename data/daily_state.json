@@ -5,34 +5,34 @@
     "20261204_TW_2355_BUY_6D",
     "20261204_TW_8996_BUY_6D"
   ],
-  "invested_cost": 40349.0,
+  "invested_cost": 40268.0,
   "realized_pnl": -3528.0,
   "positions": {
     "6213": {
       "shares": 29,
       "entry_price": 512.72,
-      "current_price": 594.0,
+      "current_price": 593.0,
       "highest_price": 623.0,
       "ratchet_stop": 530.0,
-      "score": 75.92,
+      "score": 75.7,
       "buy_date": "2026-12-02"
     },
     "2355": {
       "shares": 199,
       "entry_price": 74.9,
-      "current_price": 74.5,
+      "current_price": 73.9,
       "highest_price": 75.1,
       "ratchet_stop": 69.0,
-      "score": 66.03,
+      "score": 64.75,
       "buy_date": "2026-12-04"
     },
     "8996": {
       "shares": 8,
-      "entry_price": 1320.0,
+      "entry_price": 1311.75,
       "current_price": 1320.0,
       "highest_price": 1320.0,
       "ratchet_stop": 1210.0,
-      "score": 60.3,
+      "score": 60.86,
       "buy_date": "2026-12-04"
     }
   }
