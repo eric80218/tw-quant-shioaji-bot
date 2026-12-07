@@ -1,45 +1,36 @@
 {
-  "last_updated": "2026-12-07 10:50:51",
+  "last_updated": "2026-12-07 11:50:59",
   "is_live": true,
-  "market_regime": "DEFENSIVE (0050跌破月線 93.5<95.2 ‧ 空手 0 倉)",
-  "daily_order_count": 0,
+  "market_regime": "DEFENSIVE (0050跌破月線 92.9<95.2 ‧ 空手 0 倉)",
+  "daily_order_count": 1,
   "max_daily_orders": 3,
-  "nav": 46472.0,
-  "realized_pnl": -3528.0,
-  "available_cash": 1557.0,
-  "invested_cost": 40268.0,
+  "nav": 45157.0,
+  "realized_pnl": -4843.0,
+  "available_cash": 15299.0,
+  "invested_cost": 25342.0,
   "single_slot_limit": 15000.0,
   "max_slots": 0,
   "positions": {
-    "2355": {
-      "shares": 199,
-      "entry_price": 74.9,
-      "current_price": 69.1,
-      "highest_price": 75.1,
-      "ratchet_stop": 69.0,
-      "score": 56.04,
-      "buy_date": "2026-12-04"
-    },
     "6213": {
       "shares": 29,
       "entry_price": 512.72,
-      "current_price": 547.0,
+      "current_price": 537.0,
       "highest_price": 623.0,
       "ratchet_stop": 530.0,
-      "score": 63.85,
+      "score": 61.05,
       "buy_date": "2026-12-02"
     },
     "8996": {
       "shares": 8,
       "entry_price": 1311.75,
-      "current_price": 1275.0,
+      "current_price": 1230.0,
       "highest_price": 1320.0,
       "ratchet_stop": 1210.0,
-      "score": 56.88,
+      "score": 51.79,
       "buy_date": "2026-12-04"
     }
   },
-  "latest_signal": "持倉棘輪安全 ‧ 無新增買賣訊號 | 🟢 永豐實盤與憑證已連線",
+  "latest_signal": "2355 賣出 199股 @ 68.7元 | 🟢 永豐實盤與憑證已連線",
   "scanned_pool": [
     "2308",
     "3037",
@@ -66,43 +57,29 @@
     {
       "symbol": "6213",
       "name": "聯茂",
-      "price": 547.0,
-      "score": 63.85,
-      "status": "HOLDING"
-    },
-    {
-      "symbol": "8996",
-      "name": "高力",
-      "price": 1275.0,
-      "score": 56.88,
+      "price": 537.0,
+      "score": 61.05,
       "status": "HOLDING"
     },
     {
       "symbol": "2355",
       "name": "敬鵬",
-      "price": 69.1,
-      "score": 56.04,
+      "price": 69.0,
+      "score": 55.83,
+      "status": "HOLDING"
+    },
+    {
+      "symbol": "8996",
+      "name": "高力",
+      "price": 1230.0,
+      "score": 51.79,
       "status": "HOLDING"
     },
     {
       "symbol": "3711",
       "name": "日月光投控",
-      "price": 552.0,
-      "score": 50.9,
-      "status": "WAIT"
-    },
-    {
-      "symbol": "2344",
-      "name": "華邦電",
-      "price": 113.0,
-      "score": 48.6,
-      "status": "WAIT"
-    },
-    {
-      "symbol": "2408",
-      "name": "南亞科",
-      "price": 342.0,
-      "score": 47.5,
+      "price": 548.0,
+      "score": 49.7,
       "status": "WAIT"
     },
     {
@@ -113,10 +90,31 @@
       "status": "WAIT"
     },
     {
+      "symbol": "2344",
+      "name": "華邦電",
+      "price": 112.0,
+      "score": 47.4,
+      "status": "WAIT"
+    },
+    {
+      "symbol": "2408",
+      "name": "南亞科",
+      "price": 340.0,
+      "score": 46.7,
+      "status": "WAIT"
+    },
+    {
       "symbol": "3026",
       "name": "禾伸堂",
       "price": 419.5,
       "score": 46.4,
+      "status": "WAIT"
+    },
+    {
+      "symbol": "2327",
+      "name": "國巨*",
+      "price": 365.0,
+      "score": 46.3,
       "status": "WAIT"
     },
     {
@@ -136,15 +134,8 @@
     {
       "symbol": "2492",
       "name": "華新科",
-      "price": 239.0,
-      "score": 45.9,
-      "status": "WAIT"
-    },
-    {
-      "symbol": "2327",
-      "name": "國巨*",
-      "price": 363.0,
-      "score": 45.5,
+      "price": 238.5,
+      "score": 45.6,
       "status": "WAIT"
     },
     {
@@ -164,15 +155,15 @@
     {
       "symbol": "4958",
       "name": "臻鼎-KY",
-      "price": 368.5,
-      "score": 41.1,
+      "price": 366.0,
+      "score": 40.3,
       "status": "WAIT"
     },
     {
       "symbol": "1303",
       "name": "南亞",
-      "price": 242.0,
-      "score": 38.9,
+      "price": 240.5,
+      "score": 38.1,
       "status": "WAIT"
     },
     {
@@ -185,8 +176,8 @@
     {
       "symbol": "2368",
       "name": "金像電",
-      "price": 788.0,
-      "score": 34.6,
+      "price": 789.0,
+      "score": 34.8,
       "status": "WAIT"
     },
     {
