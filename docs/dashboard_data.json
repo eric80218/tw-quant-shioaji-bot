@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-12-07 12:50:55",
+  "last_updated": "2026-12-07 13:05:50",
   "is_live": true,
-  "market_regime": "DEFENSIVE (0050跌破月線 91.8<95.2 ‧ 空手 0 倉)",
+  "market_regime": "DEFENSIVE (0050跌破月線 91.9<95.2 ‧ 空手 0 倉)",
   "daily_order_count": 1,
   "max_daily_orders": 3,
   "nav": 45157.0,
@@ -14,23 +14,23 @@
     "6213": {
       "shares": 29,
       "entry_price": 512.72,
-      "current_price": 529.0,
+      "current_price": 532.0,
       "highest_price": 623.0,
       "ratchet_stop": 530.0,
-      "score": 58.85,
+      "score": 59.67,
       "buy_date": "2026-12-02"
     },
     "8996": {
       "shares": 8,
       "entry_price": 1311.75,
-      "current_price": 1205.0,
+      "current_price": 1215.0,
       "highest_price": 1320.0,
       "ratchet_stop": 1210.0,
-      "score": 49.02,
+      "score": 50.12,
       "buy_date": "2026-12-04"
     }
   },
-  "latest_signal": "⚠️ 6213 永豐委託失敗/退單（已攔截未記帳） | 🟢 永豐實盤與憑證已連線",
+  "latest_signal": "持倉棘輪安全 ‧ 無新增買賣訊號 | 🟢 永豐實盤與憑證已連線",
   "scanned_pool": [
     "2308",
     "3037",
@@ -57,8 +57,8 @@
     {
       "symbol": "6213",
       "name": "聯茂",
-      "price": 529.0,
-      "score": 58.85,
+      "price": 532.0,
+      "score": 59.67,
       "status": "HOLDING"
     },
     {
@@ -71,9 +71,16 @@
     {
       "symbol": "8996",
       "name": "高力",
-      "price": 1205.0,
-      "score": 49.02,
+      "price": 1215.0,
+      "score": 50.12,
       "status": "HOLDING"
+    },
+    {
+      "symbol": "3711",
+      "name": "日月光投控",
+      "price": 541.0,
+      "score": 47.8,
+      "status": "WAIT"
     },
     {
       "symbol": "3037",
@@ -83,10 +90,10 @@
       "status": "WAIT"
     },
     {
-      "symbol": "3711",
-      "name": "日月光投控",
-      "price": 539.0,
-      "score": 47.3,
+      "symbol": "2344",
+      "name": "華邦電",
+      "price": 111.5,
+      "score": 46.8,
       "status": "WAIT"
     },
     {
@@ -104,10 +111,10 @@
       "status": "WAIT"
     },
     {
-      "symbol": "2344",
-      "name": "華邦電",
-      "price": 110.5,
-      "score": 45.6,
+      "symbol": "2408",
+      "name": "南亞科",
+      "price": 335.0,
+      "score": 44.7,
       "status": "WAIT"
     },
     {
@@ -120,15 +127,8 @@
     {
       "symbol": "2327",
       "name": "國巨*",
-      "price": 359.5,
-      "score": 44.2,
-      "status": "WAIT"
-    },
-    {
-      "symbol": "2408",
-      "name": "南亞科",
-      "price": 333.5,
-      "score": 44.1,
+      "price": 360.0,
+      "score": 44.3,
       "status": "WAIT"
     },
     {
@@ -155,8 +155,8 @@
     {
       "symbol": "2303",
       "name": "聯電",
-      "price": 86.6,
-      "score": 39.3,
+      "price": 86.7,
+      "score": 39.5,
       "status": "WAIT"
     },
     {
