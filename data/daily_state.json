@@ -1,9 +1,7 @@
 {
-  "date": "2026-12-07",
-  "order_count": 1,
-  "executed_hashes": [
-    "20261207_TW_2355_SELL_ATR"
-  ],
+  "date": "2026-12-08",
+  "order_count": 0,
+  "executed_hashes": [],
   "invested_cost": 25362.9,
   "realized_pnl": -4843.0,
   "positions": {
