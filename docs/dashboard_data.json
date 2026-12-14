@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-12-14 12:51:00",
+  "last_updated": "2026-12-14 13:05:48",
   "is_live": true,
-  "market_regime": "DEFENSIVE (0050跌破月線 87.2<92.3 ‧ 空手 0 倉)",
+  "market_regime": "DEFENSIVE (0050跌破月線 87.0<92.3 ‧ 空手 0 倉)",
   "daily_order_count": 0,
   "max_daily_orders": 3,
   "nav": 45157.0,
@@ -14,19 +14,19 @@
     "6213": {
       "shares": 29,
       "entry_price": 512.72,
-      "current_price": 429.5,
+      "current_price": 425.0,
       "highest_price": 623.0,
       "ratchet_stop": 535.0,
-      "score": 37.79,
+      "score": 36.53,
       "buy_date": "2026-12-02"
     },
     "8996": {
       "shares": 8,
       "entry_price": 1311.75,
-      "current_price": 1210.0,
+      "current_price": 1200.0,
       "highest_price": 1320.0,
       "ratchet_stop": 1210.0,
-      "score": 62.69,
+      "score": 61.36,
       "buy_date": "2026-12-04"
     }
   },
@@ -71,57 +71,50 @@
     {
       "symbol": "2359",
       "name": "所羅門",
-      "price": 99.1,
-      "score": 67.5,
+      "price": 98.7,
+      "score": 66.7,
       "status": "WAIT"
     },
     {
       "symbol": "2468",
       "name": "華經",
-      "price": 72.9,
-      "score": 60.4,
-      "status": "PASS"
+      "price": 71.7,
+      "score": 57.8,
+      "status": "WAIT"
     },
     {
       "symbol": "3715",
       "name": "定穎投控",
-      "price": 149.0,
-      "score": 53.5,
+      "price": 147.5,
+      "score": 52.0,
       "status": "WAIT"
     },
     {
       "symbol": "4916",
       "name": "事欣科",
-      "price": 103.5,
-      "score": 53.1,
+      "price": 102.5,
+      "score": 51.8,
       "status": "WAIT"
     },
     {
       "symbol": "3037",
       "name": "欣興",
-      "price": 613.0,
-      "score": 44.7,
+      "price": 604.0,
+      "score": 42.8,
       "status": "WAIT"
     },
     {
       "symbol": "3711",
       "name": "日月光投控",
-      "price": 505.0,
-      "score": 42.9,
-      "status": "WAIT"
-    },
-    {
-      "symbol": "1802",
-      "name": "台玻",
-      "price": 59.0,
-      "score": 42.8,
+      "price": 501.0,
+      "score": 41.5,
       "status": "WAIT"
     },
     {
       "symbol": "2327",
       "name": "國巨*",
-      "price": 330.0,
-      "score": 42.4,
+      "price": 327.5,
+      "score": 41.3,
       "status": "WAIT"
     },
     {
@@ -132,66 +125,73 @@
       "status": "WAIT"
     },
     {
-      "symbol": "6669",
-      "name": "緯穎",
-      "price": 1400.0,
-      "score": 40.9,
+      "symbol": "1802",
+      "name": "台玻",
+      "price": 58.1,
+      "score": 40.7,
       "status": "WAIT"
     },
     {
-      "symbol": "2408",
-      "name": "南亞科",
-      "price": 291.0,
-      "score": 39.4,
+      "symbol": "6669",
+      "name": "緯穎",
+      "price": 1395.0,
+      "score": 40.4,
       "status": "WAIT"
     },
     {
       "symbol": "2317",
       "name": "鴻海",
-      "price": 209.5,
-      "score": 38.1,
+      "price": 210.0,
+      "score": 38.7,
+      "status": "WAIT"
+    },
+    {
+      "symbol": "2408",
+      "name": "南亞科",
+      "price": 285.5,
+      "score": 37.0,
       "status": "WAIT"
     },
     {
       "symbol": "2344",
       "name": "華邦電",
-      "price": 97.4,
-      "score": 37.2,
+      "price": 96.7,
+      "score": 36.3,
       "status": "WAIT"
     },
     {
       "symbol": "2308",
       "name": "台達電",
-      "price": 950.0,
-      "score": 32.2,
+      "price": 936.0,
+      "score": 30.2,
       "status": "WAIT"
     },
     {
       "symbol": "2303",
       "name": "聯電",
-      "price": 82.1,
-      "score": 28.2,
+      "price": 81.7,
+      "score": 27.5,
       "status": "WAIT"
     },
     {
       "symbol": "1303",
       "name": "南亞",
-      "price": 201.5,
-      "score": 26.4,
+      "price": 201.0,
+      "score": 26.1,
       "status": "WAIT"
     },
     {
       "symbol": "2368",
       "name": "金像電",
-      "price": 643.0,
-      "score": 26.4,
+      "price": 637.0,
+      "score": 25.4,
       "status": "WAIT"
     },
     {
       "symbol": "2891",
       "name": "中信金",
-      "price": 57.4,
-      "score": 15.0,
+      "price": 57.3,
+      "score": 14.4,
       "status": "WAIT"
     }
   ],
