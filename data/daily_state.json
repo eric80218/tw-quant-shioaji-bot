@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-14",
+  "date": "2026-12-15",
   "order_count": 0,
   "executed_hashes": [],
   "invested_cost": 25362.9,
@@ -8,19 +8,19 @@
     "6213": {
       "shares": 29,
       "entry_price": 512.72,
-      "current_price": 425.0,
+      "current_price": 430.0,
       "highest_price": 623.0,
       "ratchet_stop": 535.0,
-      "score": 36.53,
+      "score": 37.93,
       "buy_date": "2026-12-02"
     },
     "8996": {
       "shares": 8,
       "entry_price": 1311.75,
-      "current_price": 1200.0,
+      "current_price": 1165.0,
       "highest_price": 1320.0,
       "ratchet_stop": 1210.0,
-      "score": 61.36,
+      "score": 56.8,
       "buy_date": "2026-12-04"
     }
   }
