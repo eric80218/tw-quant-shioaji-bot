@@ -8,19 +8,19 @@
     "6213": {
       "shares": 29,
       "entry_price": 512.72,
-      "current_price": 428.0,
+      "current_price": 385.5,
       "highest_price": 623.0,
       "ratchet_stop": 537.0,
-      "score": 45.47,
+      "score": 31.41,
       "buy_date": "2026-12-02"
     },
     "8996": {
       "shares": 8,
       "entry_price": 1311.75,
-      "current_price": 1100.0,
+      "current_price": 998.0,
       "highest_price": 1320.0,
       "ratchet_stop": 1210.0,
-      "score": 53.55,
+      "score": 38.62,
       "buy_date": "2026-12-04"
     }
   }
