@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-12-18 11:51:05",
+  "last_updated": "2026-12-18 12:51:00",
   "is_live": true,
-  "market_regime": "DEFENSIVE (0050跌破月線 90.3<91.5 ‧ 空手 0 倉)",
+  "market_regime": "DEFENSIVE (0050跌破月線 90.2<91.5 ‧ 空手 0 倉)",
   "daily_order_count": 0,
   "max_daily_orders": 3,
   "nav": 45107.0,
@@ -14,10 +14,10 @@
     "8996": {
       "shares": 8,
       "entry_price": 1311.75,
-      "current_price": 1340.0,
+      "current_price": 1325.0,
       "highest_price": 1340.0,
       "ratchet_stop": 1210.0,
-      "score": 78.28,
+      "score": 76.8,
       "buy_date": "2026-12-04"
     }
   },
@@ -48,43 +48,36 @@
     {
       "symbol": "7765",
       "name": "中華資安",
-      "price": 496.0,
-      "score": 82.4,
+      "price": 508.0,
+      "score": 87.1,
       "status": "WAIT"
     },
     {
       "symbol": "3036",
       "name": "文曄",
-      "price": 195.5,
-      "score": 74.2,
+      "price": 197.0,
+      "score": 75.6,
       "status": "PASS"
-    },
-    {
-      "symbol": "6285",
-      "name": "啟碁",
-      "price": 251.0,
-      "score": 71.2,
-      "status": "WAIT"
     },
     {
       "symbol": "2471",
       "name": "資通",
-      "price": 95.2,
-      "score": 70.3,
+      "price": 96.8,
+      "score": 73.2,
+      "status": "WAIT"
+    },
+    {
+      "symbol": "6285",
+      "name": "啟碁",
+      "price": 252.5,
+      "score": 72.4,
       "status": "WAIT"
     },
     {
       "symbol": "3715",
       "name": "定穎投控",
-      "price": 159.0,
-      "score": 53.8,
-      "status": "WAIT"
-    },
-    {
-      "symbol": "2308",
-      "name": "台達電",
-      "price": 1065.0,
-      "score": 50.0,
+      "price": 160.0,
+      "score": 54.8,
       "status": "WAIT"
     },
     {
@@ -95,31 +88,17 @@
       "status": "WAIT"
     },
     {
-      "symbol": "2344",
-      "name": "華邦電",
-      "price": 105.5,
-      "score": 47.6,
-      "status": "WAIT"
-    },
-    {
-      "symbol": "2327",
-      "name": "國巨*",
-      "price": 351.0,
-      "score": 47.5,
+      "symbol": "2308",
+      "name": "台達電",
+      "price": 1055.0,
+      "score": 48.2,
       "status": "WAIT"
     },
     {
       "symbol": "2313",
       "name": "華通",
-      "price": 184.5,
-      "score": 47.4,
-      "status": "WAIT"
-    },
-    {
-      "symbol": "3037",
-      "name": "欣興",
-      "price": 636.0,
-      "score": 47.1,
+      "price": 183.0,
+      "score": 46.3,
       "status": "WAIT"
     },
     {
@@ -130,31 +109,52 @@
       "status": "WAIT"
     },
     {
+      "symbol": "2327",
+      "name": "國巨*",
+      "price": 347.0,
+      "score": 45.6,
+      "status": "WAIT"
+    },
+    {
+      "symbol": "2344",
+      "name": "華邦電",
+      "price": 104.0,
+      "score": 45.6,
+      "status": "WAIT"
+    },
+    {
+      "symbol": "3037",
+      "name": "欣興",
+      "price": 626.0,
+      "score": 45.0,
+      "status": "WAIT"
+    },
+    {
       "symbol": "2303",
       "name": "聯電",
-      "price": 85.8,
-      "score": 44.8,
+      "price": 85.1,
+      "score": 43.3,
       "status": "WAIT"
     },
     {
       "symbol": "2408",
       "name": "南亞科",
-      "price": 299.5,
-      "score": 42.3,
+      "price": 294.0,
+      "score": 39.8,
       "status": "WAIT"
     },
     {
       "symbol": "4958",
       "name": "臻鼎-KY",
-      "price": 298.0,
-      "score": 36.3,
+      "price": 296.5,
+      "score": 35.7,
       "status": "WAIT"
     },
     {
       "symbol": "1303",
       "name": "南亞",
-      "price": 201.5,
-      "score": 36.2,
+      "price": 200.0,
+      "score": 35.4,
       "status": "WAIT"
     },
     {
@@ -167,22 +167,22 @@
     {
       "symbol": "3189",
       "name": "景碩",
-      "price": 416.0,
-      "score": 30.5,
+      "price": 415.5,
+      "score": 30.4,
       "status": "WAIT"
     },
     {
       "symbol": "2368",
       "name": "金像電",
-      "price": 686.0,
-      "score": 25.8,
+      "price": 684.0,
+      "score": 25.5,
       "status": "WAIT"
     },
     {
       "symbol": "2891",
       "name": "中信金",
-      "price": 53.9,
-      "score": 0.3,
+      "price": 53.7,
+      "score": 0.0,
       "status": "WAIT"
     }
   ],
