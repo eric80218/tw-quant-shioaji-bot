@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-12-21 09:33:29",
+  "last_updated": "2026-12-21 09:51:04",
   "is_live": true,
-  "market_regime": "DEFENSIVE (0050跌破月線 91.6<92.0 ‧ 空手 0 倉)",
+  "market_regime": "DEFENSIVE (0050跌破月線 91.4<92.0 ‧ 空手 0 倉)",
   "daily_order_count": 0,
   "max_daily_orders": 3,
   "nav": 45107.0,
@@ -14,10 +14,10 @@
     "8996": {
       "shares": 8,
       "entry_price": 1311.75,
-      "current_price": 1390.0,
+      "current_price": 1335.0,
       "highest_price": 1390.0,
       "ratchet_stop": 1210.0,
-      "score": 76.14,
+      "score": 69.88,
       "buy_date": "2026-12-04"
     }
   },
@@ -48,8 +48,8 @@
     {
       "symbol": "6285",
       "name": "啟碁",
-      "price": 277.0,
-      "score": 82.5,
+      "price": 272.5,
+      "score": 80.2,
       "status": "PASS"
     },
     {
@@ -62,127 +62,127 @@
     {
       "symbol": "2308",
       "name": "台達電",
-      "price": 1100.0,
-      "score": 53.4,
+      "price": 1095.0,
+      "score": 52.6,
       "status": "PASS"
+    },
+    {
+      "symbol": "2317",
+      "name": "鴻海",
+      "price": 221.5,
+      "score": 48.4,
+      "status": "WAIT"
     },
     {
       "symbol": "3711",
       "name": "日月光投控",
-      "price": 550.0,
-      "score": 52.5,
+      "price": 537.0,
+      "score": 47.7,
       "status": "PASS"
     },
     {
       "symbol": "6213",
       "name": "聯茂",
-      "price": 475.0,
-      "score": 50.1,
-      "status": "WAIT"
-    },
-    {
-      "symbol": "2317",
-      "name": "鴻海",
-      "price": 222.0,
-      "score": 49.0,
-      "status": "PASS"
-    },
-    {
-      "symbol": "2327",
-      "name": "國巨*",
-      "price": 352.5,
-      "score": 42.8,
-      "status": "WAIT"
-    },
-    {
-      "symbol": "2449",
-      "name": "京元電子",
-      "price": 173.0,
-      "score": 42.7,
+      "price": 464.5,
+      "score": 47.1,
       "status": "WAIT"
     },
     {
       "symbol": "2303",
       "name": "聯電",
-      "price": 87.3,
-      "score": 42.2,
+      "price": 86.8,
+      "score": 40.8,
+      "status": "WAIT"
+    },
+    {
+      "symbol": "2327",
+      "name": "國巨*",
+      "price": 348.5,
+      "score": 40.5,
+      "status": "WAIT"
+    },
+    {
+      "symbol": "2449",
+      "name": "京元電子",
+      "price": 170.0,
+      "score": 39.7,
       "status": "WAIT"
     },
     {
       "symbol": "2313",
       "name": "華通",
-      "price": 188.0,
-      "score": 41.8,
-      "status": "WAIT"
-    },
-    {
-      "symbol": "3037",
-      "name": "欣興",
-      "price": 644.0,
-      "score": 39.8,
-      "status": "WAIT"
-    },
-    {
-      "symbol": "1303",
-      "name": "南亞",
-      "price": 208.5,
-      "score": 39.8,
+      "price": 184.5,
+      "score": 39.2,
       "status": "WAIT"
     },
     {
       "symbol": "1301",
       "name": "台塑",
-      "price": 57.7,
-      "score": 37.3,
+      "price": 57.3,
+      "score": 36.0,
+      "status": "WAIT"
+    },
+    {
+      "symbol": "3037",
+      "name": "欣興",
+      "price": 628.0,
+      "score": 35.9,
+      "status": "WAIT"
+    },
+    {
+      "symbol": "1303",
+      "name": "南亞",
+      "price": 202.0,
+      "score": 35.1,
       "status": "WAIT"
     },
     {
       "symbol": "2344",
       "name": "華邦電",
-      "price": 102.5,
-      "score": 36.4,
+      "price": 101.0,
+      "score": 34.0,
       "status": "WAIT"
     },
     {
       "symbol": "1802",
       "name": "台玻",
-      "price": 54.6,
-      "score": 33.5,
+      "price": 53.6,
+      "score": 30.9,
       "status": "WAIT"
     },
     {
       "symbol": "2408",
       "name": "南亞科",
-      "price": 294.0,
-      "score": 31.3,
+      "price": 290.0,
+      "score": 28.8,
       "status": "WAIT"
     },
     {
       "symbol": "4958",
       "name": "臻鼎-KY",
-      "price": 301.0,
-      "score": 30.5,
+      "price": 293.5,
+      "score": 26.2,
       "status": "WAIT"
     },
     {
       "symbol": "3189",
       "name": "景碩",
-      "price": 416.0,
-      "score": 26.4,
-      "status": "WAIT"
-    },
-    {
-      "symbol": "2368",
-      "name": "金像電",
-      "price": 684.0,
-      "score": 25.9,
+      "price": 411.0,
+      "score": 24.5,
       "status": "WAIT"
     },
     {
       "symbol": "2891",
       "name": "中信金",
-      "price": 54.7,
-      "score": 13.6,
+      "price": 56.2,
+      "score": 22.6,
+      "status": "WAIT"
+    },
+    {
+      "symbol": "2368",
+      "name": "金像電",
+      "price": 666.0,
+      "score": 22.6,
       "status": "WAIT"
     }
   ],
