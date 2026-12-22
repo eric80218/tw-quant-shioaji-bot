@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-12-22 09:50:59",
+  "last_updated": "2026-12-22 10:51:01",
   "is_live": true,
-  "market_regime": "BULL (0050站穩月線 92.3>=92.0 ‧ 開放 3 倉)",
+  "market_regime": "DEFENSIVE (0050跌破月線 91.8<92.0 ‧ 空手 0 倉)",
   "daily_order_count": 0,
   "max_daily_orders": 3,
   "nav": 45107.0,
@@ -9,15 +9,15 @@
   "available_cash": 30102.0,
   "invested_cost": 10494.0,
   "single_slot_limit": 15000.0,
-  "max_slots": 3,
+  "max_slots": 0,
   "positions": {
     "8996": {
       "shares": 8,
       "entry_price": 1311.75,
-      "current_price": 1365.0,
+      "current_price": 1320.0,
       "highest_price": 1395.0,
       "ratchet_stop": 1210.0,
-      "score": 63.19,
+      "score": 57.62,
       "buy_date": "2026-12-04"
     }
   },
@@ -46,25 +46,25 @@
   ],
   "scan_details": [
     {
+      "symbol": "2049",
+      "name": "上銀",
+      "price": 405.5,
+      "score": 90.6,
+      "status": "PASS"
+    },
+    {
       "symbol": "6285",
       "name": "啟碁",
-      "price": 295.5,
-      "score": 87.6,
+      "price": 285.5,
+      "score": 83.1,
       "status": "PASS"
     },
     {
       "symbol": "2395",
       "name": "研華",
-      "price": 841.0,
-      "score": 87.4,
+      "price": 824.0,
+      "score": 82.5,
       "status": "WAIT"
-    },
-    {
-      "symbol": "2049",
-      "name": "上銀",
-      "price": 389.5,
-      "score": 85.1,
-      "status": "PASS"
     },
     {
       "symbol": "2379",
@@ -76,113 +76,113 @@
     {
       "symbol": "2464",
       "name": "盟立",
-      "price": 198.0,
-      "score": 67.5,
+      "price": 192.5,
+      "score": 62.7,
       "status": "WAIT"
     },
     {
       "symbol": "2317",
       "name": "鴻海",
-      "price": 227.0,
-      "score": 55.1,
+      "price": 227.5,
+      "score": 55.7,
       "status": "PASS"
     },
     {
       "symbol": "2308",
       "name": "台達電",
-      "price": 1105.0,
-      "score": 53.2,
+      "price": 1085.0,
+      "score": 50.2,
       "status": "PASS"
     },
     {
       "symbol": "3711",
       "name": "日月光投控",
-      "price": 548.0,
-      "score": 50.4,
+      "price": 545.0,
+      "score": 49.4,
       "status": "PASS"
     },
     {
       "symbol": "2344",
       "name": "華邦電",
-      "price": 108.0,
-      "score": 47.9,
-      "status": "PASS"
+      "price": 106.5,
+      "score": 45.6,
+      "status": "WAIT"
     },
     {
       "symbol": "2327",
       "name": "國巨*",
-      "price": 354.5,
-      "score": 45.7,
-      "status": "PASS"
+      "price": 353.0,
+      "score": 45.0,
+      "status": "WAIT"
     },
     {
       "symbol": "2303",
       "name": "聯電",
-      "price": 87.6,
-      "score": 43.8,
+      "price": 87.7,
+      "score": 44.0,
       "status": "WAIT"
     },
     {
       "symbol": "6213",
       "name": "聯茂",
-      "price": 469.5,
-      "score": 42.6,
-      "status": "WAIT"
-    },
-    {
-      "symbol": "2313",
-      "name": "華通",
-      "price": 188.0,
-      "score": 40.1,
-      "status": "WAIT"
-    },
-    {
-      "symbol": "3037",
-      "name": "欣興",
-      "price": 643.0,
-      "score": 38.9,
+      "price": 453.5,
+      "score": 37.9,
       "status": "WAIT"
     },
     {
       "symbol": "2408",
       "name": "南亞科",
-      "price": 303.0,
-      "score": 37.1,
+      "price": 301.5,
+      "score": 36.2,
+      "status": "WAIT"
+    },
+    {
+      "symbol": "2313",
+      "name": "華通",
+      "price": 183.0,
+      "score": 35.7,
+      "status": "WAIT"
+    },
+    {
+      "symbol": "3037",
+      "name": "欣興",
+      "price": 618.0,
+      "score": 33.8,
       "status": "WAIT"
     },
     {
       "symbol": "1303",
       "name": "南亞",
-      "price": 201.5,
-      "score": 35.7,
+      "price": 198.5,
+      "score": 33.8,
       "status": "WAIT"
     },
     {
       "symbol": "3189",
       "name": "景碩",
-      "price": 426.5,
-      "score": 30.8,
-      "status": "WAIT"
-    },
-    {
-      "symbol": "2368",
-      "name": "金像電",
-      "price": 682.0,
-      "score": 28.6,
+      "price": 413.5,
+      "score": 27.3,
       "status": "WAIT"
     },
     {
       "symbol": "2891",
       "name": "中信金",
-      "price": 55.8,
-      "score": 21.6,
+      "price": 56.7,
+      "score": 26.8,
+      "status": "WAIT"
+    },
+    {
+      "symbol": "2368",
+      "name": "金像電",
+      "price": 667.0,
+      "score": 24.8,
       "status": "WAIT"
     },
     {
       "symbol": "2880",
       "name": "華南金",
-      "price": 35.2,
-      "score": 18.8,
+      "price": 35.0,
+      "score": 17.8,
       "status": "WAIT"
     }
   ],
