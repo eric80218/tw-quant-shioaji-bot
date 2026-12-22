@@ -8,10 +8,10 @@
     "8996": {
       "shares": 8,
       "entry_price": 1311.75,
-      "current_price": 1395.0,
+      "current_price": 1365.0,
       "highest_price": 1395.0,
       "ratchet_stop": 1210.0,
-      "score": 76.64,
+      "score": 63.19,
       "buy_date": "2026-12-04"
     }
   }
