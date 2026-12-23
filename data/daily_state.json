@@ -4,7 +4,16 @@
   "executed_hashes": [
     "20261223_TW_8996_SELL_ATR"
   ],
-  "invested_cost": 0.0,
+  "invested_cost": 10494.0,
   "realized_pnl": -5964.0,
-  "positions": {}
+  "positions": {
+    "8996": {
+      "shares": 8,
+      "entry_price": 1311.75,
+      "highest_price": 1310.0,
+      "current_price": 1140.0,
+      "ratchet_stop": 1206.81,
+      "score": 28.96
+    }
+  }
 }
