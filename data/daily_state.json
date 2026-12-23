@@ -1,18 +1,10 @@
 {
   "date": "2026-12-23",
-  "order_count": 0,
-  "executed_hashes": [],
-  "invested_cost": 10494.0,
-  "realized_pnl": -4893.0,
-  "positions": {
-    "8996": {
-      "shares": 8,
-      "entry_price": 1311.75,
-      "current_price": 1260.0,
-      "highest_price": 1395.0,
-      "ratchet_stop": 1210.0,
-      "score": 50.53,
-      "buy_date": "2026-12-04"
-    }
-  }
+  "order_count": 1,
+  "executed_hashes": [
+    "20261223_TW_8996_SELL_ATR"
+  ],
+  "invested_cost": 0.0,
+  "realized_pnl": -5964.0,
+  "positions": {}
 }
