@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-24 11:50:58",
+  "last_updated": "2026-12-24 12:50:56",
   "is_live": true,
   "market_regime": "DEFENSIVE (0050跌破月線 89.2<91.6 ‧ 空手 0 倉)",
   "daily_order_count": 1,
@@ -38,8 +38,8 @@
     {
       "symbol": "5388",
       "name": "中磊",
-      "price": 107.0,
-      "score": 105.7,
+      "price": 106.0,
+      "score": 104.7,
       "status": "PASS"
     },
     {
@@ -50,6 +50,13 @@
       "status": "PASS"
     },
     {
+      "symbol": "6285",
+      "name": "啟碁",
+      "price": 276.5,
+      "score": 75.9,
+      "status": "PASS"
+    },
+    {
       "symbol": "6446",
       "name": "藥華藥",
       "price": 1440.0,
@@ -57,17 +64,10 @@
       "status": "PASS"
     },
     {
-      "symbol": "6285",
-      "name": "啟碁",
-      "price": 272.5,
-      "score": 72.6,
-      "status": "WAIT"
-    },
-    {
       "symbol": "2379",
       "name": "瑞昱",
-      "price": 835.0,
-      "score": 71.0,
+      "price": 826.0,
+      "score": 68.7,
       "status": "WAIT"
     },
     {
@@ -80,9 +80,9 @@
     {
       "symbol": "2049",
       "name": "上銀",
-      "price": 383.5,
-      "score": 65.6,
-      "status": "WAIT"
+      "price": 385.5,
+      "score": 66.3,
+      "status": "PASS"
     },
     {
       "symbol": "2317",
@@ -106,73 +106,73 @@
       "status": "WAIT"
     },
     {
+      "symbol": "2313",
+      "name": "華通",
+      "price": 180.5,
+      "score": 36.8,
+      "status": "WAIT"
+    },
+    {
       "symbol": "3711",
       "name": "日月光投控",
-      "price": 509.0,
-      "score": 35.4,
+      "price": 511.0,
+      "score": 36.1,
       "status": "WAIT"
     },
     {
       "symbol": "2891",
       "name": "中信金",
-      "price": 56.6,
-      "score": 30.8,
-      "status": "WAIT"
-    },
-    {
-      "symbol": "2313",
-      "name": "華通",
-      "price": 174.0,
-      "score": 30.6,
-      "status": "WAIT"
-    },
-    {
-      "symbol": "2880",
-      "name": "華南金",
-      "price": 36.0,
-      "score": 28.2,
+      "price": 56.3,
+      "score": 28.9,
       "status": "WAIT"
     },
     {
       "symbol": "2327",
       "name": "國巨*",
-      "price": 319.0,
-      "score": 24.6,
+      "price": 325.0,
+      "score": 28.6,
       "status": "WAIT"
     },
     {
-      "symbol": "2408",
-      "name": "南亞科",
-      "price": 269.0,
-      "score": 23.2,
-      "status": "WAIT"
-    },
-    {
-      "symbol": "1303",
-      "name": "南亞",
-      "price": 177.0,
-      "score": 19.2,
+      "symbol": "2880",
+      "name": "華南金",
+      "price": 35.8,
+      "score": 26.7,
       "status": "WAIT"
     },
     {
       "symbol": "6213",
       "name": "聯茂",
-      "price": 396.5,
-      "score": 18.2,
+      "price": 417.0,
+      "score": 25.6,
+      "status": "WAIT"
+    },
+    {
+      "symbol": "2408",
+      "name": "南亞科",
+      "price": 272.5,
+      "score": 24.7,
       "status": "WAIT"
     },
     {
       "symbol": "3037",
       "name": "欣興",
-      "price": 544.0,
-      "score": 17.5,
+      "price": 566.0,
+      "score": 23.8,
+      "status": "WAIT"
+    },
+    {
+      "symbol": "1303",
+      "name": "南亞",
+      "price": 183.0,
+      "score": 22.6,
       "status": "WAIT"
     },
     {
       "symbol": "3189",
       "name": "景碩",
-      "price": 349.5,
-      "score": 10.4,
+      "price": 360.0,
+      "score": 14.0,
       "status": "WAIT"
     }
   ],
