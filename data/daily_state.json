@@ -1,8 +1,20 @@
 {
   "date": "2026-12-25",
-  "order_count": 0,
-  "executed_hashes": [],
-  "invested_cost": 0,
+  "order_count": 1,
+  "executed_hashes": [
+    "20261225_TW_5388_BUY_6D"
+  ],
+  "invested_cost": 14981.0,
   "realized_pnl": -7712.0,
-  "positions": {}
+  "positions": {
+    "5388": {
+      "shares": 136,
+      "entry_price": 110.0,
+      "current_price": 110.0,
+      "highest_price": 110.0,
+      "ratchet_stop": 100.5,
+      "score": 108.3,
+      "buy_date": "2026-12-25"
+    }
+  }
 }

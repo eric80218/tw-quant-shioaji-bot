@@ -1,17 +1,27 @@
 {
-  "last_updated": "2026-12-25 11:50:57",
+  "last_updated": "2026-12-25 12:51:07",
   "is_live": true,
   "market_regime": "BULL (0050站穩月線 nan>=nan ‧ 開放 3 倉)",
-  "daily_order_count": 0,
+  "daily_order_count": 1,
   "max_daily_orders": 3,
   "nav": 42288.0,
   "realized_pnl": -7712.0,
-  "available_cash": 38059.0,
-  "invested_cost": 0,
+  "available_cash": 23078.0,
+  "invested_cost": 14981.0,
   "single_slot_limit": 15000.0,
   "max_slots": 3,
-  "positions": {},
-  "latest_signal": "持倉棘輪安全 ‧ 無新增買賣訊號 | 🟢 永豐實盤與憑證已連線",
+  "positions": {
+    "5388": {
+      "shares": 136,
+      "entry_price": 110.0,
+      "current_price": 110.0,
+      "highest_price": 110.0,
+      "ratchet_stop": 100.5,
+      "score": 108.3,
+      "buy_date": "2026-12-25"
+    }
+  },
+  "latest_signal": "5388 買進 136股 @ 110.0元 | 🟢 永豐實盤與憑證已連線",
   "scanned_pool": [
     "3037",
     "1303",
