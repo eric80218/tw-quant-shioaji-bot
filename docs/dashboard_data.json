@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-12-28 12:50:59",
+  "last_updated": "2026-12-28 13:05:54",
   "is_live": true,
-  "market_regime": "DEFENSIVE (0050跌破月線 89.1<91.3 ‧ 空手 0 倉)",
+  "market_regime": "DEFENSIVE (0050跌破月線 88.9<91.2 ‧ 空手 0 倉)",
   "daily_order_count": 0,
   "max_daily_orders": 3,
   "nav": 42288.0,
@@ -14,19 +14,19 @@
     "6285": {
       "shares": 53,
       "entry_price": 277.38,
-      "current_price": 263.5,
+      "current_price": 263.0,
       "highest_price": 279.0,
       "ratchet_stop": 256.5,
-      "score": 68.1,
+      "score": 67.7,
       "buy_date": "2026-12-25"
     },
     "5388": {
       "shares": 136,
       "entry_price": 109.15,
-      "current_price": 111.5,
-      "highest_price": 112.5,
-      "ratchet_stop": 102.0,
-      "score": 105.86,
+      "current_price": 113.5,
+      "highest_price": 113.5,
+      "ratchet_stop": 103.0,
+      "score": 107.61,
       "buy_date": "2026-12-25"
     }
   },
@@ -57,37 +57,44 @@
     {
       "symbol": "5388",
       "name": "中磊",
-      "price": 111.5,
-      "score": 105.86,
+      "price": 113.5,
+      "score": 107.61,
       "status": "HOLDING"
     },
     {
       "symbol": "7765",
       "name": "中華資安",
-      "price": 648.0,
-      "score": 83.1,
+      "price": 652.0,
+      "score": 84.3,
       "status": "WAIT"
     },
     {
       "symbol": "2379",
       "name": "瑞昱",
-      "price": 899.0,
-      "score": 78.5,
+      "price": 904.0,
+      "score": 79.3,
       "status": "PASS"
     },
     {
       "symbol": "6446",
       "name": "藥華藥",
-      "price": 1450.0,
-      "score": 72.1,
+      "price": 1465.0,
+      "score": 73.8,
       "status": "PASS"
     },
     {
       "symbol": "6285",
       "name": "啟碁",
-      "price": 263.5,
-      "score": 68.1,
+      "price": 263.0,
+      "score": 67.7,
       "status": "HOLDING"
+    },
+    {
+      "symbol": "2049",
+      "name": "上銀",
+      "price": 386.0,
+      "score": 64.7,
+      "status": "WAIT"
     },
     {
       "symbol": "2464",
@@ -97,52 +104,38 @@
       "status": "PASS"
     },
     {
-      "symbol": "2049",
-      "name": "上銀",
-      "price": 384.5,
-      "score": 64.0,
-      "status": "WAIT"
-    },
-    {
       "symbol": "2317",
       "name": "鴻海",
-      "price": 223.5,
-      "score": 57.9,
+      "price": 222.5,
+      "score": 56.6,
       "status": "WAIT"
     },
     {
       "symbol": "2308",
       "name": "台達電",
-      "price": 1045.0,
-      "score": 46.5,
+      "price": 1050.0,
+      "score": 47.3,
       "status": "WAIT"
     },
     {
       "symbol": "3711",
       "name": "日月光投控",
-      "price": 500.0,
-      "score": 38.7,
+      "price": 498.5,
+      "score": 38.2,
       "status": "WAIT"
     },
     {
       "symbol": "2313",
       "name": "華通",
-      "price": 177.0,
-      "score": 34.8,
+      "price": 176.0,
+      "score": 34.1,
       "status": "WAIT"
     },
     {
       "symbol": "2880",
       "name": "華南金",
-      "price": 35.8,
-      "score": 32.2,
-      "status": "WAIT"
-    },
-    {
-      "symbol": "6213",
-      "name": "聯茂",
-      "price": 410.5,
-      "score": 30.9,
+      "price": 35.5,
+      "score": 31.3,
       "status": "WAIT"
     },
     {
@@ -150,6 +143,13 @@
       "name": "中信金",
       "price": 55.9,
       "score": 30.6,
+      "status": "WAIT"
+    },
+    {
+      "symbol": "6213",
+      "name": "聯茂",
+      "price": 408.0,
+      "score": 29.9,
       "status": "WAIT"
     },
     {
@@ -162,29 +162,29 @@
     {
       "symbol": "2408",
       "name": "南亞科",
-      "price": 268.5,
-      "score": 28.0,
+      "price": 267.5,
+      "score": 27.6,
       "status": "WAIT"
     },
     {
       "symbol": "1303",
       "name": "南亞",
-      "price": 180.5,
-      "score": 27.2,
+      "price": 179.5,
+      "score": 26.5,
       "status": "WAIT"
     },
     {
       "symbol": "2368",
       "name": "金像電",
-      "price": 599.0,
-      "score": 25.2,
+      "price": 597.0,
+      "score": 24.8,
       "status": "WAIT"
     },
     {
       "symbol": "3189",
       "name": "景碩",
-      "price": 356.0,
-      "score": 18.8,
+      "price": 354.0,
+      "score": 18.2,
       "status": "WAIT"
     },
     {
