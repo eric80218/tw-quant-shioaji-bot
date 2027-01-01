@@ -1,37 +1,35 @@
 {
-  "date": "2026-12-31",
-  "order_count": 1,
-  "executed_hashes": [
-    "20261231_TW_6416_BUY_6D"
-  ],
+  "date": "2027-01-01",
+  "order_count": 0,
+  "executed_hashes": [],
   "invested_cost": 37571.4,
   "realized_pnl": -7712.0,
   "positions": {
     "5388": {
       "shares": 136,
       "entry_price": 109.15,
-      "current_price": 119.5,
-      "highest_price": 119.5,
+      "current_price": 120.0,
+      "highest_price": 120.0,
       "ratchet_stop": 109.5,
-      "score": 99.45,
+      "score": 99.86,
       "buy_date": "2026-12-25"
     },
     "6285": {
       "shares": 53,
       "entry_price": 277.38,
-      "current_price": 292.5,
+      "current_price": 288.0,
       "highest_price": 292.5,
       "ratchet_stop": 256.5,
-      "score": 83.17,
+      "score": 81.16,
       "buy_date": "2026-12-25"
     },
     "6416": {
       "shares": 35,
       "entry_price": 229.31,
-      "current_price": 227.5,
+      "current_price": 227.0,
       "highest_price": 229.5,
       "ratchet_stop": 211.0,
-      "score": 101.79,
+      "score": 101.56,
       "buy_date": "2026-12-31"
     }
   }
